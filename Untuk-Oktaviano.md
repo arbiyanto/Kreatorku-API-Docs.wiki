@@ -16,9 +16,11 @@ yang update cukup field yang perlu diubah aja yang dikirim.
 Jadi di sini cuma ada 2 input dari user:
 - `name`
 - `stock`
+
 sisanya kamu isi default dari koding
 
 yang delete, bisa dilihat di Product.md
+
 yang List produk, juga bisa dilihat di Product.md
 
 itu saja sementara.
