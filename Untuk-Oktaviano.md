@@ -14,8 +14,8 @@ Untuk Oktaviano Field Create Products:
 yang update cukup field yang perlu diubah aja yang dikirim.
 
 Jadi di sini cuma ada 2 input dari user:
-    - `name`
-    - `stock`
+- `name`
+- `stock`
 sisanya kamu isi default dari koding
 
 yang delete, bisa dilihat di Product.md
